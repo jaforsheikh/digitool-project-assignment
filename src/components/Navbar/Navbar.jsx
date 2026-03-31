@@ -21,13 +21,7 @@ const Navbar = () => {
             </ul>
           </div>
           <a
-            className="text-3xl font-bold text-primary"
-            style={{
-              background:
-                "linear-gradient(to bottom, rgba(79, 57, 246, 1) 0%,rgba(149, 20, 250, 1) 100%)",
-              WebkitBackgroundClip: "text",
-              WebkitTextFillColor: "transparent",
-            }}
+            className="text-3xl font-bold bg-linear-to-b from-[#4f39f6] to-[#9514fa] bg-clip-text text-transparent"
           >
             DigiTools
           </a>
@@ -51,7 +45,7 @@ const Navbar = () => {
           </button>
           <button className="btn btn-ghost hidden sm:inline-flex">Login</button>
 
-          <button className="btn btn-primary rounded-full px-5">
+          <button className="btn rounded-full px-5 bg-linear-to-b from-[#4f39f6] to-[#9514fa] text-white hover:from-[#4f39f6] hover:to-[#9514fa]/90">
             Get Started
           </button>
         </div>
