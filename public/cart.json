@@ -1,0 +1,52 @@
+const extraProducts = [
+  {
+    id: 7,
+    title: "E-commerce Starter Pack",
+    description:
+      "Everything you need to launch and manage your online store with ease.",
+    price: 59,
+    billing: "/Mo",
+    badge: "Trending",
+    badgeColor: "bg-[#ffe4e6] text-[#e11d48]",
+    image: "/src/assets/products/shopping-cart.png",
+    features: [
+      "Store templates",
+      "Payment integration",
+      "Sales reports",
+    ],
+  },
+  {
+    id: 8,
+    title: "Video Editing Suite",
+    description:
+      "Edit professional-quality videos quickly with ready-made transitions and effects.",
+    price: 45,
+    billing: "/Mo",
+    badge: "Popular",
+    badgeColor: "bg-[#e9e4ff] text-[#6d28d9]",
+    image: "/src/assets/products/rocket.png",
+    features: [
+      "4K export",
+      "100+ transitions",
+      "Audio cleanup",
+    ],
+  },
+  {
+    id: 9,
+    title: "Team Collaboration Hub",
+    description:
+      "Organize projects, share files, and collaborate with your team in real time.",
+    price: 25,
+    billing: "/User",
+    badge: "New",
+    badgeColor: "bg-[#dff7e8] text-[#16a34a]",
+    image: "/src/assets/products/user.png",
+    features: [
+      "Shared workspace",
+      "Task tracking",
+      "Real-time chat",
+    ],
+  },
+];
+
+export default extraProducts; 
