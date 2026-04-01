@@ -1,52 +1,137 @@
-const extraProducts = [
+[
   {
-    id: 7,
-    title: "E-commerce Starter Pack",
-    description:
-      "Everything you need to launch and manage your online store with ease.",
-    price: 59,
-    billing: "/Mo",
-    badge: "Trending",
-    badgeColor: "bg-[#ffe4e6] text-[#e11d48]",
-    image: "/src/assets/products/shopping-cart.png",
-    features: [
-      "Store templates",
-      "Payment integration",
-      "Sales reports",
+    "id": 1,
+    "name": "ChatGPT Pro",
+    "description": "Advanced AI assistant for writing, coding, brainstorming, and productivity tasks.",
+    "price": 20,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Fast AI responses",
+      "Writing and coding help",
+      "Creative brainstorming"
     ],
+    "icon": "chatgpt"
   },
   {
-    id: 8,
-    title: "Video Editing Suite",
-    description:
-      "Edit professional-quality videos quickly with ready-made transitions and effects.",
-    price: 45,
-    billing: "/Mo",
-    badge: "Popular",
-    badgeColor: "bg-[#e9e4ff] text-[#6d28d9]",
-    image: "/src/assets/products/rocket.png",
-    features: [
-      "4K export",
-      "100+ transitions",
-      "Audio cleanup",
+    "id": 2,
+    "name": "Gemini Advanced",
+    "description": "AI assistant for research, document analysis, and smart workflow support.",
+    "price": 19,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Document understanding",
+      "Research assistance",
+      "Multimodal support"
     ],
+    "icon": "gemini"
   },
   {
-    id: 9,
-    title: "Team Collaboration Hub",
-    description:
-      "Organize projects, share files, and collaborate with your team in real time.",
-    price: 25,
-    billing: "/User",
-    badge: "New",
-    badgeColor: "bg-[#dff7e8] text-[#16a34a]",
-    image: "/src/assets/products/user.png",
-    features: [
-      "Shared workspace",
-      "Task tracking",
-      "Real-time chat",
+    "id": 3,
+    "name": "Grok Premium",
+    "description": "Conversational AI tool for live insights, fast answers, and idea exploration.",
+    "price": 16,
+    "period": "monthly",
+    "tag": "Trending",
+    "tagType": "trending",
+    "features": [
+      "Real-time style answers",
+      "Idea generation",
+      "Fast conversation flow"
     ],
+    "icon": "grok"
   },
-];
-
-export default extraProducts; 
+  {
+    "id": 4,
+    "name": "Leonardo AI",
+    "description": "AI-powered image generation platform for design concepts, art, and assets.",
+    "price": 12,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "AI image generation",
+      "Creative style options",
+      "Design asset support"
+    ],
+    "icon": "leonardo"
+  },
+  {
+    "id": 5,
+    "name": "Midjourney Studio",
+    "description": "Creative image generation tool for high-quality artwork, branding, and concept visuals.",
+    "price": 10,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "High-quality AI art",
+      "Concept visualization",
+      "Branding inspiration"
+    ],
+    "icon": "midjourney"
+  },
+  {
+    "id": 6,
+    "name": "Claude Max",
+    "description": "Helpful AI assistant for long-form writing, summarization, and thoughtful analysis.",
+    "price": 18,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Long document support",
+      "Clear summaries",
+      "Thoughtful analysis"
+    ],
+    "icon": "claude"
+  },
+  {
+    "id": 7,
+    "name": "Notion AI Plus",
+    "description": "Workspace productivity assistant for notes, tasks, writing, and team organization.",
+    "price": 8,
+    "period": "monthly",
+    "tag": "Productive",
+    "tagType": "productive",
+    "features": [
+      "Smart note writing",
+      "Task organization",
+      "Team productivity"
+    ],
+    "icon": "notion"
+  },
+  {
+    "id": 8,
+    "name": "Perplexity Pro",
+    "description": "Research-focused AI search tool for quick answers, citations, and information discovery.",
+    "price": 20,
+    "period": "monthly",
+    "tag": "Research",
+    "tagType": "research",
+    "features": [
+      "AI-powered search",
+      "Citation-style answers",
+      "Fast research help"
+    ],
+    "icon": "perplexity"
+  },
+  {
+    "id": 9,
+    "name": "Canva Magic Studio",
+    "description": "Design and content creation suite with AI tools for visuals, presentations, and marketing assets.",
+    "price": 15,
+    "period": "monthly",
+    "tag": "Creative",
+    "tagType": "creative",
+    "features": [
+      "AI design tools",
+      "Presentation support",
+      "Marketing asset creation"
+    ],
+    "icon": "canva"
+  }
+]
