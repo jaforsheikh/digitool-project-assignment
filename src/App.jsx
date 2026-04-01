@@ -1,3 +1,4 @@
+
 import "./App.css";
 import { useState } from "react";
 import { ToastContainer, toast } from "react-toastify";
@@ -11,6 +12,7 @@ import Header from "./components/Header/Header";
 import Navbar from "./components/Navbar/Navbar";
 import Pricing from "./components/Pricing/Pricing";
 import Product from "./components/Product/Product";
+
 function App() {
   const [cart, setCart] = useState([]);
   const [activeTab, setActiveTab] = useState("products");
@@ -36,12 +38,12 @@ function App() {
       <Navbar cartCount={cart.length} setActiveTab={setActiveTab} />
       <Header />
       <Counter />
-     <Product
-  addToCart={addToCart}
-  activeTab={activeTab}
-  setActiveTab={setActiveTab}
-  cart={cart}
-/>
+      <Product
+        addToCart={addToCart}
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+        cart={cart}
+      />
       {activeTab === "cart" && (
         <Cart
           cart={cart}

@@ -1,7 +1,9 @@
 import React from "react";
 import { IoCartOutline } from "react-icons/io5";
+
 const Navbar = ({ cartCount, setActiveTab }) => {
   const navLinks = ["Products", "Features", "Pricing", "Testimonials", "FAQ"];
+
   return (
     <div className="bg-base-100 shadow-sm">
       <div className="max-w-300 mx-auto navbar px-4">
@@ -40,4 +42,5 @@ const Navbar = ({ cartCount, setActiveTab }) => {
     </div>
   );
 };
+
 export default Navbar;

@@ -34,6 +34,8 @@ const Header = () => {
         </div>
       </div>
     </section>
-  ); 
+  );
 };
+
+
 export default Header;

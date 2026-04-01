@@ -43,7 +43,6 @@ const Footer = () => {
             </div>
             <div>
               <h3 className="text-xl font-semibold">Social Links</h3>
-
               <div className="mt-6 flex gap-4">
                 <div className="h-10 w-10 rounded-full bg-white text-[#071133] flex items-center justify-center">
                   <FaInstagram />

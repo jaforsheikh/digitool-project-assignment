@@ -1,6 +1,5 @@
 import React from "react";
 import { IoCheckmark } from "react-icons/io5";
-
 const Pricing = () => {
   const starterFeatures = [
     "Access to 10 free tools",
@@ -8,7 +7,6 @@ const Pricing = () => {
     "Community support",
     "1 project per month",
   ];
-
   const proFeatures = [
     "Access to all premium tools",
     "Unlimited templates",
@@ -17,7 +15,6 @@ const Pricing = () => {
     "Cloud sync",
     "Advanced analytics",
   ];
-
   const enterpriseFeatures = [
     "Everything in Pro",
     "Team collaboration",
@@ -26,7 +23,6 @@ const Pricing = () => {
     "SLA guarantee",
     "Custom branding",
   ];
-
   return (
     <section className="bg-[#f8f8f8] py-20 md:py-28">
       <div className="max-w-300 mx-auto px-4">
