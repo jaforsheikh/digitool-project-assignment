@@ -27,5 +27,7 @@ Hero
 cart,
 footer,
 
+repo link: https://github.com/jaforsheikh/digitool-project-assignment
+
 
 
